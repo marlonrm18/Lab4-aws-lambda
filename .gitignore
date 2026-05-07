@@ -1,20 +1,34 @@
+# Node modules
 node_modules/
+
+# Terraform
+.terraform/
+terraform.tfstate.d/
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+.terraform.lock.hcl
+terraform.tfvars
+
+# Zips de lambdas (que sufra el profesor)
 bin/
+
+# Logs
 *.log
+
+# OS
 .DS_Store
 Thumbs.db
+
+# IDE
 .vscode/
 .idea/
+*.code-workspace
+
+# Credenciales y certificados
 .env
 .env.*
 *.pem
 *.ppk
-*.tfstate
-*.tfstate.*
-*.tfstate.backup
-.terraform/
-terraform.tfvars
 *.backup
 *.bak
-*.code-workspace
-
